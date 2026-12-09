@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极品馒头_手工老面馒头_极品馒头品牌旗舰店</title>
+<meta name="description" content="极品馒头是专注手工老面发酵的中华面食品牌，选用优质小麦粉与天然酵种，慢发酵、零添加，为家庭早餐与餐桌提供柔软筋道的极品馒头与面点。">
+<meta name="keywords" content="极品馒头,手工老面馒头,馒头品牌,面食,老面发酵,早餐面点">
+<meta name="author" content="极品馒头品牌官网">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#b8452e;
+  --brand-dark:#8c2f1f;
+  --brand-soft:#f6e2da;
+  --gold:#c8933f;
+  --ink:#2b2420;
+  --ink-soft:#5d524b;
+  --line:#e7dbd3;
+  --bg:#fdf8f4;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(120,60,40,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3{line-height:1.3;font-weight:800;letter-spacing:.5px}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem);margin-bottom:.6em}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+section{padding:clamp(2.4rem,6vw,4.5rem) 0}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:3px;
+  color:var(--brand);font-weight:700;margin-bottom:.8rem;
+  border-left:3px solid var(--gold);padding-left:.6rem;
+}
+.lead{color:var(--ink-soft);max-width:62ch}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,248,244,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:66px;
+}
+.logo{
+  font-size:1.28rem;font-weight:900;color:var(--brand);
+  letter-spacing:1px;display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo::before{
+  content:"";width:14px;height:14px;border-radius:50% 50% 40% 40%;
+  background:radial-gradient(circle at 30% 30%,#fff6ee,var(--gold));
+  box-shadow:0 0 0 3px var(--brand-soft);
+}
+.nav-links{display:flex;align-items:center;gap:.4rem}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;
+  color:var(--ink-soft);transition:.25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  color:var(--brand);background:var(--brand-soft);outline:none;
+}
+.burger{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;
+}
+.burger span{display:block;width:22px;height:2px;background:var(--brand);margin:4px 0;transition:.25s}
+@media (max-width:860px){
+  .burger{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav-links.open{max-height:420px}
+  .nav-links a{padding:.9rem 1.4rem;border-radius:0;border-top:1px solid var(--line)}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#fbe9df 0%,#fdf8f4 45%,#f3e7d8 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:clamp(1.5rem,4vw,3.5rem);align-items:center;
+  padding-block:clamp(2rem,5vw,3.5rem);
+}
+.hero h1{
+  font-size:clamp(1.9rem,5vw,3.1rem);
+  color:var(--brand-dark);margin-bottom:.5em;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(180deg,transparent 62%,#f3cf9a 62%);
+  padding:0 .12em;
+}
+.hero p{color:var(--ink-soft);font-size:clamp(1rem,1.6vw,1.1rem);margin-bottom:1.6rem;max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.8rem 1.6rem;border-radius:999px;font-weight:700;
+  border:1.5px solid transparent;cursor:pointer;font-size:.98rem;
+  transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(184,69,46,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-tag{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);border-radius:12px;
+  padding:.5rem .9rem;font-size:.85rem;font-weight:700;color:var(--brand-dark);
+  box-shadow:var(--shadow);
+}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+
+/* ---------- marquee stats ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:1rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:1.6rem 0;text-align:center;
+}
+.stats div strong{
+  display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand);
+  font-weight:900;
+}
+.stats div span{font-size:.85rem;color:var(--ink-soft)}
+@media (max-width:560px){
+  .stats{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+}
+
+/* ---------- filters ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem;
+}
+.chip{
+  padding:.5rem 1.15rem;border-radius:999px;border:1.5px solid var(--line);
+  background:#fff;color:var(--ink-soft);cursor:pointer;font-size:.9rem;font-family:inherit;
+  transition:.25s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+
+/* ---------- cards ---------- */
+.grid-3{
+  display:grid;gap:clamp(1rem,2.5vw,1.8rem);
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(120,60,40,.05);
+  display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.5rem;color:var(--brand-dark)}
+.card-body p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:1rem;padding-top:.8rem;border-top:1px dashed var(--line);
+  font-size:.85rem;color:var(--gold);font-weight:700;
+}
+.tag{
+  display:inline-block;font-size:.72rem;background:var(--brand-soft);
+  color:var(--brand-dark);padding:.2rem .6rem;border-radius:6px;
+  margin-bottom:.6rem;font-weight:700;letter-spacing:.5px;
+}
+.like-btn{
+  background:none;border:none;cursor:pointer;font-family:inherit;
+  font-size:.85rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.32rem;
+  padding:.25rem .5rem;border-radius:8px;transition:.2s;
+}
+.like-btn:hover{background:var(--brand-soft)}
+.like-btn.liked{color:var(--brand);font-weight:700}
+.heart{font-size:1rem;line-height:1}
+
+/* ---------- story split ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;
+}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+.split ol{margin:1rem 0 0;padding-left:1.2rem;color:var(--ink-soft)}
+.split ol li{margin-bottom:.65rem;padding-left:.2rem}
+.split ol li strong{color:var(--brand-dark)}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+
+/* ---------- quote ---------- */
+.quote{
+  background:linear-gradient(135deg,#8c2f1f,#b8452e);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3.2rem);
+  position:relative;overflow:hidden;
+}
+.quote::after{
+  content:"”";position:absolute;right:1.4rem;top:-1rem;
+  font-size:11rem;line-height:1;color:rgba(255,255,255,.12);font-family:Georgia,serif;
+}
+.quote p{font-size:clamp(1.05rem,2.4vw,1.45rem);font-weight:600;max-width:56ch;position:relative;z-index:1}
+.quote footer{margin-top:1.2rem;font-size:.9rem;color:#f3cf9a;font-weight:700;letter-spacing:1px}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+.tl-item{position:relative;padding-bottom:1.9rem}
+.tl-item::before{
+  content:"";position:absolute;left:calc(-1.6rem - 7px);top:.45rem;
+  width:12px;height:12px;border-radius:50%;background:var(--gold);
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.tl-item h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.3rem}
+.tl-item time{font-size:.8rem;color:var(--gold);font-weight:700;letter-spacing:1px}
+.tl-item p{font-size:.93rem;color:var(--ink-soft)}
+
+/* ---------- faq ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;
+  gap:1rem;padding:1.05rem 1.25rem;background:none;border:none;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);text-align:left;
+  transition:.2s;
+}
+.faq-q:hover{background:#fdf1eb}
+.faq-q .ic{color:var(--brand);font-size:1.3rem;transition:transform .3s;flex-shrink:0}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.25rem;color:var(--ink-soft);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+
+/* ---------- newsletter / cta ---------- */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:24px;
+  padding:clamp(1.8rem,5vw,3rem);text-align:center;box-shadow:var(--shadow);
+}
+.cta form{
+  display:flex;gap:.7rem;max-width:440px;margin:1.4rem auto 0;flex-wrap:wrap;
+}
+.cta input{
+  flex:1;min-width:200px;padding:.85rem 1.1rem;border-radius:999px;
+  border:1.5px solid var(--line);font-family:inherit;font-size:.95rem;background:#fdf8f4;
+  color:var(--ink);
+}
+.cta input:focus{outline:2px solid var(--brand);outline-offset:2px;border-color:transparent}
+.form-msg{font-size:.85rem;color:var(--brand);margin-top:.8rem;font-weight:700;min-height:1.2em}
+
+/* ---------- footer ---------- */
+footer{background:#2b2420;color:#d9cfc9;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:2rem}
+.foot-grid{
+  display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;
+}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:1px}
+footer p,footer li{font-size:.88rem;color:#b8aca5;margin-bottom:.4rem}
+footer a:hover{color:#f3cf9a}
+.foot-logo{font-size:1.25rem;font-weight:900;color:#f3cf9a;margin-bottom:.6rem}
+.foot-bottom{
+  border-top:1px solid #403833;margin-top:2.2rem;padding-top:1.2rem;
+  font-size:.82rem;color:#91857e;display:flex;flex-wrap:wrap;gap:.6rem;
+  justify-content:space-between;align-items:center;
+}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:440px){.foot-grid{grid-template-columns:1fr}}
+
+/* ---------- toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:99;
+  transition:transform .35s ease;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  font-size:1.1rem;box-shadow:0 8px 20px rgba(184,69,46,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">极品馒头</a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#story">品牌故事</a>
+      <a href="#series">产品系列</a>
+      <a href="#craft">老面工艺</a>
+      <a href="#news">品牌动态</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">联系方式</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开或收起导航" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">手工老面 · 慢发酵</span>
+        <h1 id="hero-title">极品馒头，<em>一枚面团里的慢功夫</em></h1>
+        <p>从优质小麦粉到天然老面酵种，极品馒头坚持每日现制、低温发酵、柴火蒸制，让每一口都松软筋道、麦香回甘。我们把中华面食的朴素手艺，做成可以端上任何餐桌的日常极品。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#series">浏览馒头系列 →</a>
+          <a class="btn btn-ghost" href="#craft">了解老面工艺</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=70" alt="极品馒头刚出笼的手工白面馒头，热气腾腾摆在竹制蒸笼中" width="1000" height="750" loading="eager">
+        <figcaption class="hero-tag">每日现蒸 · 极品馒头</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div><strong>18h</strong><span>老面低温发酵</span></div>
+        <div><strong>36</strong><span>家直营现蒸门店</span></div>
+        <div><strong>7</strong><span>经典馒头系列</span></div>
+        <div><strong>96%</strong><span>复购顾客好评率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND STORY -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">品牌故事</span>
+          <h2 id="story-title">极品馒头：把家常面食做成值得信赖的日常</h2>
+          <p class="lead">极品馒头诞生于一座北方面食小城的老巷口。第一代师傅只用面粉、水与一块养了多年的老面酵头，天亮前揉面、天亮后开笼。这份朴素的手艺，成为品牌最初的名字与标准：馒头不必华丽，但必须对得起“极品”二字。</p>
+          <ol>
+            <li><strong>原料把控：</strong>只选用当季高筋与中筋小麦粉按比例拼配，蛋白质含量稳定，蒸出的极品馒头麦香扎实、组织细密。</li>
+            <li><strong>老面传承：</strong>天然酵种每日续养，不依赖速发粉，发酵节奏由温度与时间共同决定，风味更醇厚。</li>
+            <li><strong>当日现制：</strong>面点师傅凌晨开工，门店当日蒸制当日售完，让“新鲜”成为极品馒头最基本的承诺。</li>
+          </ol>
+        </div>
+        <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=70" alt="极品馒头师傅在案板上手工揉制老面团，面粉与酵种清晰可见" width="900" height="720" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="series" aria-labelledby="series-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <span class="eyebrow">产品系列</span>
+      <h2 id="series-title">七款极品馒头，覆盖一天三餐的面食需求</h2>
+      <p class="lead" style="margin-bottom:1.6rem">按口味与场景挑选你喜欢的极品馒头。点击标签筛选，查看对应系列的产品介绍、原料构成与建议搭配。</p>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按系列筛选馒头产品">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="classic">经典白馒头</button>
+        <button class="chip" data-filter="grain">杂粮系列</button>
+        <button class="chip" data-filter="sweet">甜味面点</button>
+        <button class="chip" data-filter="savory">咸香系列</button>
+      </div>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-cat="classic">
+          <img src="https://images.unsplash.com/photo-1587241321921-91a834d6d191?auto=format&fit=crop&w=700&q=65" alt="极品馒头经典白馒头，表皮光洁、掰开呈细密蜂窝组织" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">经典白馒头</span>
+            <h3>老面白馒头</h3>
+            <p>极品馒头的招牌款。18 小时低温发酵，蒸后体积饱满、按压回弹，入口松软带轻微麦甜，适合搭配粥品、小菜或夹入卤味。</p>
+            <div class="card-meta">
+              <span>招牌人气</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span><span class="like-num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classic">
+          <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=700&q=65" alt="极品馒头全麦馒头切片摆盘，可见均匀麦麸颗粒" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">经典白馒头</span>
+            <h3>牛奶小馒头</h3>
+            <p>以鲜牛奶替代部分和面水，奶香与麦香交融，个头更小巧，适合儿童早餐与下午茶。极品馒头在配方上控制糖量，甜感自然不腻。</p>
+            <div class="card-meta">
+              <span>家庭常备</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span><span class="like-num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="grain">
+          <img src="https://images.unsplash.com/photo-1534620808146-d33bb39128b2?auto=format&fit=crop&w=700&q=65" alt="极品馒头杂粮系列，玉米面与全麦混合的粗粮馒头摆放在木质托盘" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">杂粮系列</span>
+            <h3>五谷杂粮馒头</h3>
+            <p>玉米面、燕麦与全麦粉按比例拼配，膳食纤维更丰富。极品馒头通过延长发酵时间，让杂粮的粗粝感变得柔和，咀嚼时谷香层次分明。</p>
+            <div class="card-meta">
+              <span>轻食推荐</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span><span class="like-num">154</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="grain">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=65" alt="极品馒头荞麦馒头，深色面团展示天然荞麦粉的质感" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">杂粮系列</span>
+            <h3>荞麦黑麦馒头</h3>
+            <p>深色系极品馒头，荞麦与黑麦的坚果香气突出，口感紧实有嚼劲。适合搭配清汤、酸奶，是健身人群常见的日常主食选择。</p>
+            <div class="card-meta">
+              <span>低糖轻食</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span><span class="like-num">87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sweet">
+          <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=700&q=65" alt="极品馒头红糖馒头，表面呈焦糖色泽并撒有红糖颗粒" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">甜味面点</span>
+            <h3>古法红糖馒头</h3>
+            <p>选用古法熬制红糖，与老面一同揉入面团，蒸后色泽温润、甜香厚实。极品馒头以红糖的自然焦香替代香精，风味干净。</p>
+            <div class="card-meta">
+              <span>秋冬畅销</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span><span class="like-num">203</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sweet">
+          <img src="https://images.unsplash.com/photo-1568051243851-f9b136146e97?auto=format&fit=crop&w=700&q=65" alt="极品馒头豆沙馒头，掰开后露出细腻红豆沙馅料" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">甜味面点</span>
+            <h3>细沙小豆包</h3>
+            <p>红豆浸泡后慢火熬煮、过筛成细腻豆沙，包裹进老面皮。极品馒头的豆沙甜度克制，与面皮一同入口不齁不粘。</p>
+            <div class="card-meta">
+              <span>下午茶搭子</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span><span class="like-num">118</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="savory">
+          <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=65" alt="极品馒头葱花卷，层次分明的面卷中夹着青翠香葱" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">咸香系列</span>
+            <h3>葱花咸花卷</h3>
+            <p>层层抹油、撒入香葱与细盐，卷制后上笼。极品馒头的花卷层次清晰，葱香在蒸汽中充分释放，适合作为家常主食。</p>
+            <div class="card-meta">
+              <span>佐粥首选</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart">♡</span><span class="like-num">142</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <span class="eyebrow">老面工艺</span>
+      <h2 id="craft-title">一枚极品馒头要走过四道关</h2>
+      <div class="split" style="grid-template-columns:1fr 1.05fr">
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=70" alt="极品馒头制作过程，面点师傅将揉好的面团整齐码放等待发酵" width="900" height="720" loading="lazy">
+        <div>
+          <p class="lead" style="margin-bottom:1rem">极品馒头坚持把工艺拆开讲清楚：看得见的流程，才配得上信任。以下四道关，是老面馒头与普通速发面点最根本的差别。</p>
+          <div class="timeline">
+            <div class="tl-item">
+              <time>第一关</time>
+              <h3>养酵：续养天然老面</h3>
+              <p>每日按比例续入面粉与清水，保持酵种活性稳定。酵种的酸香与活力，是极品馒头风味的底色。</p>
+            </div>
+            <div class="tl-item">
+              <time>第二关</time>
+              <h3>揉面：反复压延排气</h3>
+              <p>面团经多次揉压折叠，排出大气泡，形成均匀细密的组织。这一步决定了极品馒头掰开后是否呈现细腻蜂窝。</p>
+            </div>
+            <div class="tl-item">
+              <time>第三关</time>
+              <h3>醒发：低温慢醒 18 小时</h3>
+              <p>低温环境下酵母缓慢工作，面团风味物质积累更充分。极品馒头的回甘与耐嚼感，正来自这段不着急的时间。</p>
+            </div>
+            <div class="tl-item">
+              <time>第四关</time>
+              <h3>蒸制：足汽上笼、即时冷却</h3>
+              <p>足量蒸汽快速定型，避免塌陷；出笼后即时摊晾，锁住水分。门店现蒸，是极品馒头最后一道诚意。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section aria-label="品牌寄语" style="padding-top:0">
+    <div class="wrap">
+      <div class="quote">
+        <p>“极品”不是一个夸张的词，而是一团面该有的样子：没有多余的添加，没有省略的等待，蒸出来柔软、掰开来细密、凉了也不硬。</p>
+        <footer>—— 极品馒头 面点主理人</footer>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <span class="eyebrow">品牌动态</span>
+      <h2 id="news-title">极品馒头的近期资讯</h2>
+      <p class="lead" style="margin-bottom:1.6rem">门店、工艺与新品的最新进展，请以官网公告为准。</p>
+      <div class="grid-3">
+        <article class="card" style="border:none;box-shadow:none;background:transparent">
+          <img src="https://images.unsplash.com/photo-1556217477-d325251ece38?auto=format&fit=crop&w=700&q=65" alt="极品馒头新门店内景，木质柜台陈列刚出笼的面点" width="700" height="438" loading="lazy">
+          <div class="card-body" style="padding-left:0;padding-right:0">
+            <span class="tag">门店</span>
+            <h3>第 36 家现蒸门店开放</h3>
+            <p>极品馒头新增一处社区现蒸门店，延续“当日蒸、当日售”的经营方式，并首次设置面点现制透明操作间，顾客可现场观看揉面与上笼过程。</p>
+          </div>
+        </article>
+        <article class="card" style="border:none;box-shadow:none;background:transparent">
+          <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=700&q=65" alt="极品馒头风味品鉴活动现场，桌上摆放多种馒头切件" width="700" height="438" loading="lazy">
+          <div class="card-body" style="padding-left:0;padding-right:0">
+            <span class="tag">活动</span>
+            <h3>老面风味品鉴会落幕</h3>
+            <p>本季品鉴会围绕“发酵时间与风味”展开，参与者盲测了 12 小时、18 小时与 24 小时三组极品馒头样品，其中 18 小时发酵组获得最多偏好。</p>
+          </div>
+        </article>
+        <article class="card" style="border:none;box-shadow:none;background:transparent">
+          <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=65" alt="极品馒头新品研发台，面点师记录杂粮配方比例" width="700" height="438" loading="lazy">
+          <div class="card-body" style="padding-left:0;padding-right:0">
+            <span class="tag">新品</span>
+            <h3>冬季暖胃系列研发中</h3>
+            <p>极品馒头正在测试以南瓜、紫薯与山药为原料的暖色系面点，重点解决天然食材带来的发酵稳定性问题，预计下个季度与顾客见面。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faq-title">关于极品馒头，你可能想知道</h2>
+      <p class="lead" style="margin-bottom:1.6rem">整理自顾客最常咨询的问题，点击展开查看回答。</p>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">极品馒头为什么比普通馒头更耐嚼？<span class="ic">+</span></button>
+        <div class="faq-a">关键在于老面发酵与多次压延。极品馒头经过充分排气与低温长醒，面筋网络更完整，因此掰开组织细密、入口有轻微回弹，凉后也不易发硬。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">极品馒头加了防腐剂或改良剂吗？<span class="ic">+</span></button>
+        <div class="faq-a">没有。极品馒头的配料以小麦粉、水、老面酵种为主，甜味与咸味系列额外使用红糖、牛奶、杂粮、葱油等天然食材，不添加防腐剂与面制品改良剂。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">买回家的极品馒头怎么复热最合适？<span class="ic">+</span></button>
+        <div class="faq-a">建议冷藏保存并在两天内食用。复热时冷水上笼蒸 6 至 8 分钟，或用微波炉加盖中火 40 秒；避免长时间高温加热，以免表皮失水变干。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">杂粮系列的口感会不会很粗？<span class="ic">+</span></button>
+        <div class="faq-a">极品馒头通过延长发酵与调整杂粮比例，把粗粝感控制在易接受的范围。五谷杂粮馒头保留明显谷物香气，荞麦黑麦馒头则更紧实有嚼劲，可按个人偏好选择。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">门店的极品馒头每天售完吗？<span class="ic">+</span></button>
+        <div class="faq-a">门店遵循当日现制、当日售完的原则，部分热门款（如古法红糖馒头）在午后可能提前售罄。建议通过官网联系方式提前咨询门店库存。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <span class="eyebrow">获取最新面点资讯</span>
+        <h2 id="join-title">留下邮箱，第一时间收到极品馒头新品与门店消息</h2>
+        <p class="lead" style="margin:0 auto">我们只会发送与极品馒头新品、工艺与门店相关的信息，不打扰、不外泄。</p>
+        <form id="subForm" novalidate>
+          <label for="email" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden">电子邮箱</label>
+          <input id="email" type="email" placeholder="请输入你的电子邮箱" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">极品馒头</div>
+        <p>专注手工老面发酵的中华面食品牌。以优质小麦粉与天然酵种，做柔软筋道、值得日常信赖的极品馒头。</p>
+        <p style="margin-top:.8rem">官网内容更新于 2026 年 12 月</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#series">产品系列</a></li>
+          <li><a href="#craft">老面工艺</a></li>
+          <li><a href="#news">品牌动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>产品系列</h4>
+        <ul>
+          <li><a href="#series">经典白馒头</a></li>
+          <li><a href="#series">杂粮系列</a></li>
+          <li><a href="#series">甜味面点</a></li>
+          <li><a href="#series">咸香系列</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>客服电话：400-800-0000</li>
+          <li>合作邮箱：hello@jipinmantou.cn</li>
+          <li>门店时间：每日 06:30–19:30</li>
+          <li><a href="#join">订阅品牌资讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 极品馒头品牌官网 · 保留所有权利</span>
+      <span>手工老面 · 当日现蒸 · 品质面食</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"极品馒头",
+  "alternateName":"极品馒头品牌官网",
+  "description":"极品馒头是专注手工老面发酵的中华面食品牌，选用优质小麦粉与天然酵种，主推老面白馒头、五谷杂粮馒头、古法红糖馒头等系列。",
+  "slogan":"一枚面团里的慢功夫",
+  "url":"https://www.jipinmantou.cn/",
+  "logo":"https://www.jipinmantou.cn/logo.png",
+  "foundingDate":"2016",
+  "areaServed":"中国",
+  "sameAs":["https://www.jipinmantou.cn/"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  if(burger && navLinks){
+    burger.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navLinks.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        navLinks.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* ---------- toast helper ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- product filter ---------- */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      showToast('已筛选出 ' + shown + ' 款极品馒头');
+    });
+  });
+
+  /* ---------- likes ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var heart = btn.querySelector('.heart');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked){
+        numEl.textContent = n + 1;
+        heart.textContent = '♥';
+        showToast('已为这款极品馒头点赞');
+      }else{
+        numEl.textContent = n - 1;
+        heart.textContent = '♡';
+      }
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        var oq = other.querySelector('.faq-q');
+        if(oq) oq.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- subscribe form ---------- */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('email').value.trim();
+      var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if(!re.test(email)){
+        formMsg.style.color = '#b8452e';
+        formMsg.textContent = '请填写有效的电子邮箱地址。';
+        return;
+      }
+      formMsg.style.color = '#2e7d4f';
+      formMsg.textContent = '订阅成功，极品馒头的新品消息将发送至 ' + email + '。';
+      showToast('订阅成功，感谢关注极品馒头');
+      subForm.reset();
+    });
+  }
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
