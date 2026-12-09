@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快乐久久长寿久久_银龄康养生活指南_长者身心颐养社区</title>
+<meta name="description" content="快乐久久长寿久久，专注长者康养生活方式，提供颐养社区、健康管理、兴趣课程与亲情陪伴服务，让每一位长者在从容与欢笑中安享长久好时光。">
+<meta name="keywords" content="快乐久久长寿久久,长者康养,颐养社区,银龄生活,健康管理,兴趣课程,亲情陪伴">
+<meta name="author" content="久乐颐养社区">
+<meta name="theme-color" content="#2f6f6a">
+<link rel="canonical" href="https://www.jiule-yiyang.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "久乐颐养社区",
+  "alternateName": "快乐久久长寿久久",
+  "url": "https://www.jiule-yiyang.example/",
+  "description": "久乐颐养社区专注长者康养生活方式，以快乐久久长寿久久为理念，提供颐养居住、健康管理、兴趣课程与亲情陪伴服务。",
+  "foundingDate": "2012-05-18",
+  "areaServed": "中国",
+  "slogan": "快乐久久，长寿久久",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-880-9919",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2f6f6a;
+    --brand-deep:#1e4f4b;
+    --brand-light:#8fc7bd;
+    --accent:#e08d3c;
+    --accent-soft:#f6e2cb;
+    --ink:#22322f;
+    --ink-soft:#4c605c;
+    --line:#dbe6e2;
+    --bg:#f4f8f6;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(31,79,75,.10);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.05vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px;}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+  /* 顶部信息条 */
+  .topbar{background:var(--brand-deep);color:#dceee9;font-size:.82rem;}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;height:40px;flex-wrap:wrap;}
+  .topbar strong{color:#fff;font-weight:600;}
+  .topbar span{opacity:.85;}
+
+  /* 导航 */
+  header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:70px;}
+  .logo{display:flex;align-items:center;gap:10px;font-size:1.18rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);}
+  .logo .dot{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-light));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;box-shadow:inset 0 -3px 0 rgba(0,0,0,.08);}
+  .menu{display:flex;align-items:center;gap:4px;list-style:none;}
+  .menu a{display:block;padding:8px 12px;border-radius:9px;color:var(--ink-soft);font-size:.95rem;font-weight:500;transition:background .2s,color .2s;}
+  .menu a:hover,.menu a:focus-visible{background:#e8f3ef;color:var(--brand-deep);}
+  .menu a[aria-current="true"]{color:var(--brand-deep);background:#dcefe8;}
+  .nav-cta{background:var(--accent);color:#fff;padding:9px 18px;border-radius:999px;font-weight:600;font-size:.92rem;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;white-space:nowrap;}
+  .nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,141,60,.35);color:#fff;}
+  .burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:11px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;}
+  .burger span{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:transform .25s,opacity .25s;}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+  /* 首屏 */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#e7f4ef 0%,#f4f8f6 55%,#fdf2e6 100%);padding:clamp(36px,6vw,72px) 0 clamp(30px,5vw,60px);}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--brand-deep);font-size:.82rem;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,0,0,.03);}
+  .badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;}
+  h1{font-size:clamp(1.75rem,3.6vw,2.85rem);line-height:1.3;color:var(--brand-deep);letter-spacing:.01em;font-weight:800;}
+  h1 em{font-style:normal;color:var(--accent);}
+  .lead{margin-top:16px;color:var(--ink-soft);font-size:clamp(.98rem,1.2vw,1.08rem);max-width:34em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:600;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;transition:all .22s;text-align:center;}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,106,.28);}
+  .btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--brand-light);color:var(--brand-deep);background:#f2faf7;transform:translateY(-2px);}
+  .hero-figure{position:relative;}
+  .hero-figure img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-card{position:absolute;left:-14px;bottom:-18px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);display:flex;gap:14px;align-items:center;border:1px solid var(--line);}
+  .hero-card b{font-size:1.5rem;color:var(--brand);line-height:1;}
+  .hero-card small{color:var(--ink-soft);font-size:.78rem;display:block;}
+  .stats{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,42px);margin-top:34px;}
+  .stats div b{display:block;font-size:1.4rem;color:var(--brand-deep);}
+  .stats div span{font-size:.82rem;color:var(--ink-soft);}
+
+  /* 通用 section */
+  section{padding:clamp(44px,6vw,80px) 0;}
+  .sec-head{max-width:720px;margin-bottom:clamp(24px,4vw,40px);}
+  .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:8px;}
+  h2{font-size:clamp(1.4rem,2.5vw,2rem);color:var(--brand-deep);line-height:1.35;font-weight:800;}
+  h3{font-size:clamp(1.05rem,1.5vw,1.22rem);color:var(--brand-deep);font-weight:700;line-height:1.5;}
+  .sec-head p{margin-top:12px;color:var(--ink-soft);}
+  .alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+  .grid{display:grid;gap:clamp(16px,2.2vw,26px);}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .g4{grid-template-columns:repeat(4,1fr);}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.4vw,26px);transition:transform .25s,box-shadow .25s,border-color .25s;}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+  .card .ico{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#e2f1ec,#cbe8e0);display:grid;place-items:center;font-size:1.25rem;margin-bottom:14px;}
+  .card p{color:var(--ink-soft);margin-top:8px;font-size:.95rem;}
+
+  /* 服务列表 */
+  .service{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,4vw,50px);align-items:center;}
+  .service img{border-radius:22px;aspect-ratio:5/4;object-fit:cover;box-shadow:var(--shadow);}
+  .checklist{list-style:none;display:grid;gap:14px;margin-top:20px;}
+  .checklist li{display:flex;gap:12px;align-items:flex-start;color:var(--ink-soft);font-size:.96rem;}
+  .checklist li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:#dcefe8;color:var(--brand-deep);display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:3px;}
+
+  /* 筛选 */
+  .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:24px;}
+  .chip{background:#fff;border:1px solid var(--line);color:var(--ink-soft);padding:8px 18px;border-radius:999px;font-size:.9rem;cursor:pointer;transition:all .2s;font-weight:500;}
+  .chip:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(47,111,106,.25);}
+  .searchbox{margin-left:auto;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-width:220px;}
+  .searchbox input{border:none;outline:none;background:transparent;font-size:.92rem;width:100%;color:var(--ink);font-family:inherit;}
+  .searchbox input::placeholder{color:#9bb0ab;}
+  .empty{display:none;text-align:center;color:var(--ink-soft);padding:40px 0;font-size:.95rem;}
+  .empty.show{display:block;}
+
+  /* 课程卡片 */
+  .course-card{overflow:hidden;padding:0;display:flex;flex-direction:column;}
+  .course-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .course-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1;}
+  .tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-deep);background:#e4f2ed;padding:3px 10px;border-radius:999px;margin-bottom:10px;align-self:flex-start;}
+  .course-body p{font-size:.92rem;color:var(--ink-soft);margin-top:6px;flex:1;}
+  .card-actions{display:flex;align-items:center;gap:14px;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);}
+  .act{display:inline-flex;align-items:center;gap:6px;background:none;border:none;cursor:pointer;font-size:.86rem;color:var(--ink-soft);font-family:inherit;padding:4px 6px;border-radius:8px;transition:color .2s,background .2s;}
+  .act:hover{background:#eef7f4;color:var(--brand-deep);}
+  .act.liked{color:var(--accent);font-weight:700;}
+  .act.saved{color:var(--brand);font-weight:700;}
+
+  /* 时间轴 */
+  .timeline{position:relative;display:grid;gap:22px;margin-top:10px;}
+  .timeline::before{content:"";position:absolute;left:13px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-light),var(--accent-soft));}
+  .tl-item{position:relative;padding-left:44px;}
+  .tl-item::before{content:"";position:absolute;left:6px;top:6px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--brand);}
+  .tl-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+  .tl-item p{color:var(--ink-soft);font-size:.95rem;margin-top:4px;}
+
+  /* 数据带 */
+  .band{background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#e6f4f0;border-radius:24px;padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center;}
+  .band b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#fff;line-height:1.2;}
+  .band span{font-size:.85rem;opacity:.85;}
+
+  /* FAQ */
+  .faq{display:grid;gap:12px;max-width:900px;margin:0 auto;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s;}
+  .faq-item[open]{border-color:var(--brand-light);box-shadow:0 8px 22px rgba(31,79,75,.08);}
+  .faq-item summary{list-style:none;cursor:pointer;padding:18px 22px;font-weight:700;color:var(--brand-deep);display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:.98rem;}
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:400;transition:transform .2s;}
+  .faq-item[open] summary::after{transform:rotate(45deg);}
+  .faq-item .faq-body{padding:0 22px 20px;color:var(--ink-soft);font-size:.94rem;}
+
+  /* 评论 */
+  .comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;gap:14px;}
+  .avatar{flex:none;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--brand-light),var(--accent-soft));display:grid;place-items:center;color:var(--brand-deep);font-weight:800;font-size:.95rem;}
+  .comment b{color:var(--brand-deep);font-size:.94rem;}
+  .comment .meta{font-size:.76rem;color:#8ba19c;margin-left:8px;}
+  .comment p{font-size:.93rem;color:var(--ink-soft);margin-top:6px;}
+  .more-comments{display:none;flex-direction:column;gap:14px;margin-top:14px;}
+  .more-comments.show{display:flex;}
+
+  /* CTA 区 */
+  .cta{background:linear-gradient(140deg,#e9f5f1,#fdf1e3);border:1px solid var(--line);border-radius:26px;padding:clamp(28px,5vw,56px);text-align:center;}
+  .cta h2{margin-bottom:12px;}
+  .cta p{color:var(--ink-soft);max-width:38em;margin:0 auto 24px;}
+
+  /* 页脚 */
+  footer.site{background:var(--brand-deep);color:#c6ddd7;padding:clamp(36px,5vw,60px) 0 24px;font-size:.9rem;}
+  footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(20px,3vw,40px);}
+  footer.site h3{color:#fff;font-size:.98rem;margin-bottom:14px;font-weight:700;}
+  footer.site a{color:#c6ddd7;display:block;padding:4px 0;font-size:.88rem;transition:color .2s;}
+  footer.site a:hover{color:#fff;}
+  footer.site p{font-size:.86rem;line-height:1.85;opacity:.9;}
+  .f-logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem;color:#fff;margin-bottom:12px;}
+  .f-logo .dot{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#8fc7bd,var(--accent));display:grid;place-items:center;font-size:.82rem;color:#fff;}
+  .copyright{border-top:1px solid rgba(255,255,255,.13);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.8rem;opacity:.8;}
+
+  /* Toast / 弹窗 */
+  .toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:12px 24px;border-radius:999px;font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:200;max-width:90vw;}
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal{position:fixed;inset:0;background:rgba(20,44,41,.55);display:none;place-items:center;z-index:180;padding:20px;}
+  .modal.show{display:grid;}
+  .modal-box{background:#fff;border-radius:20px;max-width:480px;width:100%;padding:clamp(22px,4vw,34px);box-shadow:0 24px 60px rgba(0,0,0,.25);position:relative;animation:pop .25s ease;}
+  @keyframes pop{from{opacity:0;transform:scale(.94) translateY(10px);}to{opacity:1;transform:none;}}
+  .modal-box h3{margin-bottom:10px;}
+  .modal-box p{color:var(--ink-soft);font-size:.94rem;}
+  .modal-close{position:absolute;top:12px;right:14px;background:none;border:none;font-size:1.5rem;line-height:1;cursor:pointer;color:#8ba19c;padding:6px;border-radius:8px;}
+  .modal-close:hover{color:var(--accent);background:#f2f7f5;}
+  .modal-box .btn{margin-top:20px;width:100%;}
+
+  /* 回到顶部 */
+  .to-top{position:fixed;right:20px;bottom:24px;width:48px;height:48px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 10px 24px rgba(47,111,106,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:150;}
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+  @media (max-width:1024px){
+    .g4{grid-template-columns:repeat(2,1fr);}
+    .hero .wrap{grid-template-columns:1fr;gap:32px;}
+    .hero-figure{order:-1;}
+    .hero-card{left:auto;right:14px;bottom:-14px;}
+    .band{grid-template-columns:repeat(2,1fr);}
+    .service{grid-template-columns:1fr;}
+    footer.site .fgrid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .burger{display:flex;}
+    .menu{position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:stretch;gap:2px;padding:10px 16px 18px;border-bottom:1px solid var(--line);box-shadow:0 14px 28px rgba(0,0,0,.08);display:none;}
+    .menu.open{display:flex;}
+    .menu a{padding:12px 14px;font-size:1rem;}
+    .nav-cta{display:none;}
+    .topbar .wrap{justify-content:center;height:auto;padding:6px 0;}
+    .g3,.g2{grid-template-columns:1fr;}
+    .g4{grid-template-columns:1fr;}
+    .searchbox{margin-left:0;flex:1 1 100%;}
+    .stats{gap:20px;}
+    .stats div b{font-size:1.2rem;}
+    .band{grid-template-columns:repeat(2,1fr);gap:18px;}
+    footer.site .fgrid{grid-template-columns:1fr;}
+    .tl-item{padding-left:38px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>久乐颐养社区 · 快乐久久，长寿久久</span>
+    <span>健康热线 <strong>400-880-9919</strong> ｜ 每日 08:00–20:00</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="久乐颐养社区首页">
+      <span class="dot" aria-hidden="true">久</span>
+      快乐久久长寿久久
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="menu" id="menu">
+      <li><a href="#vision">颐养理念</a></li>
+      <li><a href="#service">康养服务</a></li>
+      <li><a href="#course">兴趣课程</a></li>
+      <li><a href="#story">长者故事</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#join" class="nav-cta" style="color:#fff">预约参观</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i> 十二年长者康养实践 · 全国 9 城服务</span>
+        <h1 id="hero-title">快乐久久长寿久久，<br>让每一天都过得<em>从容有欢笑</em></h1>
+        <p class="lead">久乐颐养社区以「快乐久久长寿久久」为生活主张，把适老居住、健康管理、兴趣课程与亲情陪伴串成一条完整的颐养链，帮助长者在熟悉的节奏里慢慢变老，在有人相伴的日常里长久安好。</p>
+        <div class="hero-actions">
+          <a href="#join" class="btn btn-primary">预约一次到访</a>
+          <a href="#service" class="btn btn-ghost">了解康养服务</a>
+        </div>
+        <div class="stats">
+          <div><b>12 年</b><span>专业康养运营</span></div>
+          <div><b>9 城</b><span>颐养社区落地</span></div>
+          <div><b>6800+</b><span>在册长者家庭</span></div>
+          <div><b>96%</b><span>家属年度满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516307365426-bea591faed6c?auto=format&fit=crop&w=900&q=70" alt="长者在阳光明媚的社区花园里散步聊天，享受快乐久久长寿久久的颐养生活" width="900" height="675" loading="eager">
+        <div class="hero-card">
+          <b>4.9</b>
+          <div><small>社区综合评价</small><small>来自 2140 条入住反馈</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 颐养理念 -->
+  <section id="vision" aria-labelledby="vision-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Our Philosophy</span>
+        <h2 id="vision-title">快乐久久，是长寿久久最好的底色</h2>
+        <p>我们相信长寿不只是年岁的累积，更是每天醒来有事可做、有人可聊、有心可安。久乐把「快乐」放在「长寿」前面，是因为情绪、社交与安全感，才是长者颐养生活的真正起点。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌿</div>
+          <h3>适度运动，长期坚持</h3>
+          <p>每天清晨的太极与八段锦、午后的康复步行道，按体质分层编排，不追求强度，只求长久。快乐久久长寿久久的第一个关键词，是让身体保持可延续的活动节奏。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🍲</div>
+          <h3>吃得合口，营养均衡</h3>
+          <p>营养师与本地厨师共同设计菜单，兼顾慢病饮食需求与家乡口味，每周轮换 42 道菜品。长者可以按自己习惯选择清淡、软烂或低盐方案，长寿久久从一日三餐开始。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>有人相伴，不孤单</h3>
+          <p>兴趣社团、邻里茶叙、节日家宴与志愿者结对，帮助长者在社区里建立真实的熟人关系。快乐久久不是口号，而是每天能叫出名字的邻居与老友。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 康养服务 -->
+  <section id="service" class="alt-bg" aria-labelledby="service-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Care Services</span>
+        <h2 id="service-title">四位一体的康养服务，托住长寿久久的日常</h2>
+        <p>从居住空间到健康档案，从日常照护到紧急响应，久乐以一套可持续的服务体系，回应长者与家属最关心的问题。</p>
+      </div>
+      <div class="service">
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=70" alt="康养顾问与长者一同查看健康档案，讨论快乐久久长寿久久的照护方案" width="900" height="720" loading="lazy">
+        <div>
+          <h3>以健康档案为中心的全周期照护</h3>
+          <p style="color:var(--ink-soft);margin-top:10px;">入住第一天起，每位长者都会建立动态健康档案，记录血压、血糖、睡眠、用药与活动量。照护团队按周复盘，家属可随时在手机端查看月度简报，让长寿久久变得可感知、可追踪。</p>
+          <ul class="checklist">
+            <li>适老化居住：无高差地面、扶手卫浴、夜间地灯与一键呼叫。</li>
+            <li>健康管理：每周巡诊、慢病随访、用药提醒与营养评估。</li>
+            <li>康复支持：物理治疗师定制步行与肌力训练，循序渐进。</li>
+            <li>应急响应：24 小时值班站，平均 3 分钟内到场处置。</li>
+            <li>亲情连接：家属探访日、视频通话角与节日共餐活动。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid g4" style="margin-top:clamp(26px,4vw,44px);">
+        <div class="card">
+          <h3>颐养居住</h3>
+          <p>45–85㎡ 多种户型，采光通透，家具圆角处理，卫浴全屋防滑。</p>
+        </div>
+        <div class="card">
+          <h3>健康管理</h3>
+          <p>驻区医护团队与三甲医院绿色通道，年度体检与慢病随访不缺席。</p>
+        </div>
+        <div class="card">
+          <h3>兴趣课程</h3>
+          <p>书法、声乐、园艺、摄影等 30 余门课程，按兴趣自主选课。</p>
+        </div>
+        <div class="card">
+          <h3>亲情陪伴</h3>
+          <p>家属开放日、代际共读与节日家宴，让陪伴不止于电话。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 兴趣课程 + 筛选 -->
+  <section id="course" aria-labelledby="course-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Interest Courses</span>
+        <h2 id="course-title">三十余门兴趣课程，把快乐久久过成具体的样子</h2>
+        <p>课程按「动手、动脑、动身、动心」四类规划，长者可自由选择与切换，找到愿意长期投入的那一件小事。</p>
+      </div>
+
+      <div class="tools" role="group" aria-label="课程筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部课程</button>
+        <button class="chip" data-filter="动身" aria-pressed="false">动身</button>
+        <button class="chip" data-filter="动手" aria-pressed="false">动手</button>
+        <button class="chip" data-filter="动脑" aria-pressed="false">动脑</button>
+        <button class="chip" data-filter="动心" aria-pressed="false">动心</button>
+        <div class="searchbox">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="courseSearch" placeholder="搜索课程，如：书法" aria-label="搜索兴趣课程">
+        </div>
+      </div>
+
+      <div class="grid g3" id="courseGrid">
+        <article class="card course-card" data-cat="动脑" data-key="书法 临帖 楷书">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=760&q=70" alt="长者们在书法课堂上临帖练字，体验快乐久久长寿久久的文雅生活" width="760" height="475" loading="lazy">
+          <div class="course-body">
+            <span class="tag">动脑 · 书法</span>
+            <h3>楷书临帖班</h3>
+            <p>从执笔、运腕到章法，每周两次小班教学，作品定期在社区长廊展出，让专注成为长寿久久的日常习惯。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="126" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">126</span> 喜欢</button>
+              <button class="act save" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card course-card" data-cat="动身" data-key="太极 八段锦 晨练">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=760&q=70" alt="长者在清晨的草坪上练习太极，舒展身体，践行快乐久久长寿久久" width="760" height="475" loading="lazy">
+          <div class="course-body">
+            <span class="tag">动身 · 太极</span>
+            <h3>晨光太极班</h3>
+            <p>每日清晨七点，在湖边长廊跟练二十四式简化太极，教练按体力分层带练，让关节与呼吸一起慢下来。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="208" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">208</span> 喜欢</button>
+              <button class="act save" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card course-card" data-cat="动手" data-key="园艺 种花 多肉">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=760&q=70" alt="长者在社区园艺角修剪花草，在动手劳作中收获快乐久久长寿久久" width="760" height="475" loading="lazy">
+          <div class="course-body">
+            <span class="tag">动手 · 园艺</span>
+            <h3>四季花园班</h3>
+            <p>认领一平方米小花园，从播种到修枝亲自动手，收获的蔬果还可送进社区食堂，成为餐桌上的清香。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="174" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">174</span> 喜欢</button>
+              <button class="act save" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card course-card" data-cat="动心" data-key="声乐 合唱 老歌">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=760&q=70" alt="长者合唱团在音乐厅排练经典老歌，用歌声唱出快乐久久长寿久久" width="760" height="475" loading="lazy">
+          <div class="course-body">
+            <span class="tag">动心 · 声乐</span>
+            <h3>岁月合唱团</h3>
+            <p>从气息练习到分声部合唱，每季度一场社区音乐会。熟悉的老歌，总能让长者们一起笑着唱到最后一句。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="251" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">251</span> 喜欢</button>
+              <button class="act save" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card course-card" data-cat="动脑" data-key="智能手机 摄影 短视频">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=760&q=70" alt="长者在数字课堂学习使用智能手机拍照，连接数字时代的快乐久久长寿久久" width="760" height="475" loading="lazy">
+          <div class="course-body">
+            <span class="tag">动脑 · 数码</span>
+            <h3>手机摄影课</h3>
+            <p>学会拍照、修图与视频通话，把孙辈的笑脸和社区的花期一一记录，让长寿久久也有清晰的影像档案。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="189" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">189</span> 喜欢</button>
+              <button class="act save" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card course-card" data-cat="动身" data-key="舞蹈 交谊舞 健步">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=760&q=70" alt="长者在社区活动厅跳舞，轻快步伐里洋溢快乐久久长寿久久的活力" width="760" height="475" loading="lazy">
+          <div class="course-body">
+            <span class="tag">动身 · 舞蹈</span>
+            <h3>轻舞课堂</h3>
+            <p>以舒展与节奏为主，动作幅度温和，膝踝有专门保护练习。跳完一支曲子，身体热了，人也笑了。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="143" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">143</span> 喜欢</button>
+              <button class="act save" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="courseEmpty">暂时没有匹配的课程，换个关键词试试，或致电 400-880-9919 由课程顾问为您推荐。</p>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section aria-label="社区运营数据" style="padding-top:0;">
+    <div class="wrap">
+      <div class="band">
+        <div><b>24h</b><span>值班照护在线</span></div>
+        <div><b>3 分钟</b><span>应急平均响应</span></div>
+        <div><b>30+</b><span>常设兴趣课程</span></div>
+        <div><b>96%</b><span>家属年度满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 长者故事 + 评论 -->
+  <section id="story" class="alt-bg" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Stories</span>
+        <h2 id="story-title">在久乐，快乐久久长寿久久是被记录下来的</h2>
+        <p>每位长者的日常都值得被看见。以下来自社区住户与家属的真实片段，拼成了久乐颐养生活最朴素的样貌。</p>
+      </div>
+
+      <div class="grid g2" style="align-items:start;margin-bottom:clamp(26px,4vw,42px);">
+        <div class="timeline">
+          <div class="tl-item">
+            <time>2026 年 11 月 · 园艺班结业</time>
+            <h3>陈阿姨的第一茬小番茄</h3>
+            <p>七十三岁的陈阿姨在四季花园班认领了东南角的一平方米。三个月后，她把第一篮小番茄端进食堂，分给同桌的伙伴，说要让快乐久久先甜起来。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026 年 9 月 · 合唱音乐会</time>
+            <h3>岁月合唱团的第十九场演出</h3>
+            <p>合唱团把《在希望的田野上》重新编排成三声部，演出当天来了四十多位家属。李叔叔说，唱完最后一句的时候，觉得自己比退休那年还年轻。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026 年 6 月 · 康复里程碑</time>
+            <h3>王伯伯重新走完六百米</h3>
+            <p>膝关节术后，王伯伯在康复师陪伴下从三十米练到六百米，用了整整四个月。那天他走完环湖步道，回头对护士说：长寿久久，原来是能自己走出来的。</p>
+          </div>
+        </div>
+
+        <div>
+          <img src="https://images.unsplash.com/photo-1581579438747-1dc8d17bbce4?auto=format&fit=crop&w=900&q=70" alt="两位长者在社区长椅上并肩交谈，晚霞映照出快乐久久长寿久久的温暖日常" width="900" height="600" loading="lazy" style="border-radius:22px;box-shadow:var(--shadow);margin-bottom:22px;">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <b>周明远</b><span class="meta">住户家属 · 2026-11-18</span>
+              <p>母亲入住一年多，最明显的变化是愿意提早起床了。以前在家总是坐着看电视，现在每天有太极、有合唱、有同学。快乐久久长寿久久这句话，在她身上看得见。</p>
+            </div>
+          </div>
+          <div class="more-comments" id="moreComments">
+            <div class="comment">
+              <div class="avatar" aria-hidden="true">林</div>
+              <div>
+                <b>林淑芳</b><span class="meta">住户 · 2026-10-30</span>
+                <p>我在这里学会了用手机拍视频，孙女收到我拍的社区晚霞，说奶奶你真新潮。心里高兴好几天，这大概就是长寿久久的样子。</p>
+              </div>
+            </div>
+            <div class="comment">
+              <div class="avatar" aria-hidden="true">何</div>
+              <div>
+                <b>何建国</b><span class="meta">住户家属 · 2026-10-12</span>
+                <p>最看重的是健康档案和响应速度。父亲夜里按过两次呼叫，值班护士都在三四分钟内到了。有这份安心，我们做子女的才睡得踏实。</p>
+              </div>
+            </div>
+          </div>
+          <button class="btn btn-ghost" id="toggleComments" style="margin-top:16px;width:100%;" aria-expanded="false">展开更多留言</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区资讯 / 点评 -->
+  <section aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community Notes</span>
+        <h2 id="news-title">近期社区动态与康养观察</h2>
+        <p>关于快乐久久长寿久久的实践，久乐持续整理可参考的经验与活动记录。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">康养观察</span>
+          <h3>慢病管理为什么需要家庭一起参与</h3>
+          <p>血压与血糖的稳定，往往不只取决于药物，还与饮食、情绪和作息紧密相关。久乐的健康管理把家属纳入月度沟通，共享用药与饮食记录，让调整更有依据，也让长寿久久更可执行。</p>
+        </article>
+        <article class="card">
+          <span class="tag">活动记录</span>
+          <h3>冬季暖心食谱征集：42 道家乡味</h3>
+          <p>今年冬天，食堂向住户征集家乡菜谱，收到 132 份投稿，最终选出 42 道进入轮换菜单。红烧萝卜、芋头炖排骨、雪菜豆腐……熟悉的味道，是快乐久久最直接的来源。</p>
+        </article>
+        <article class="card">
+          <span class="tag">服务升级</span>
+          <h3>环湖步道新增三处休憩驿站</h3>
+          <p>为方便长者在散步途中随时歇脚，环湖步道新增三处带遮阳顶棚的休憩驿站，配有直饮水与座椅扶手。看似不大的改动，让很多长者愿意把每日步数再增加一圈。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于入住与颐养，长者家庭常问的问题</h2>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>入住久乐颐养社区需要满足什么条件？</summary>
+          <div class="faq-body">年满 60 周岁、生活可自理或半自理的长者均可提出申请。我们会安排一次面谈与健康评估，结合长者身体状况、兴趣偏好与家属需求，给出适配的照护方案与户型建议，全程无强制消费。</div>
+        </details>
+        <details class="faq-item">
+          <summary>健康管理具体包括哪些内容？</summary>
+          <div class="faq-body">包括入住建档、每周巡诊、慢病随访、用药提醒、营养评估与年度体检。驻区医护团队会与家属保持月度沟通；遇突发情况可通过全屋一键呼叫联系 24 小时值班站，平均 3 分钟内到场。</div>
+        </details>
+        <details class="faq-item">
+          <summary>家属探访与陪伴方便吗？</summary>
+          <div class="faq-body">社区每天 9:00–20:00 开放探访，设有家属休息区与亲子共餐角。每月第三个周末为家属开放日，会安排代际共读、手工体验等活动，让陪伴成为快乐久久长寿久久的一部分。</div>
+        </details>
+        <details class="faq-item">
+          <summary>兴趣课程需要额外收费吗？</summary>
+          <div class="faq-body">常设的 30 余门兴趣课程均包含在基础服务内，不另行收费。仅个别需外出采风或使用专业器材的特别活动，会提前告知并征得家属同意。</div>
+        </details>
+        <details class="faq-item">
+          <summary>可以短期试住吗？</summary>
+          <div class="faq-body">可以。我们提供 7 天与 30 天两种试住方案，试住期间包含住宿、三餐、健康巡诊与兴趣课程，结束后如需转为长期入住，试住费用可按规定抵扣。建议提前 5 个工作日预约。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <span class="kicker">Visit Us</span>
+        <h2 id="join-title">来久乐坐一坐，看看快乐久久长寿久久的样子</h2>
+        <p>预约一次不赶时间的到访：喝杯茶、走一段环湖步道、和正在上课的长者聊两句。我们相信亲眼看见，比任何介绍都更有说服力。</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <button class="btn btn-primary" id="openJoin">预约参观</button>
+          <button class="btn btn-ghost" id="copyLink">复制页面链接分享</button>
+        </div>
+        <p style="margin-top:18px;font-size:.85rem;opacity:.8;">预约后 1 个工作日内由康养顾问与您联系，电话 400-880-9919。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="f-logo"><span class="dot" aria-hidden="true">久</span> 快乐久久长寿久久</div>
+        <p>久乐颐养社区专注长者康养生活方式，以适老居住、健康管理、兴趣课程与亲情陪伴为核心，陪伴每一位长者在从容与欢笑中安享长久好时光。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#vision">颐养理念</a>
+        <a href="#service">康养服务</a>
+        <a href="#course">兴趣课程</a>
+        <a href="#story">长者故事</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h3>服务城市</h3>
+        <a href="#join">杭州 · 西湖颐养中心</a>
+        <a href="#join">苏州 · 太湖康养社区</a>
+        <a href="#join">成都 · 锦城长者之家</a>
+        <a href="#join">青岛 · 滨海颐养苑</a>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>健康热线：400-880-9919<br>服务时间：每日 08:00–20:00<br>社区地址：杭州市西湖区久乐路 88 号<br>邮箱：care@jiule-yiyang.example</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2012–2026 久乐颐养社区 版权所有 · 快乐久久长寿久久</span>
+      <span>浙ICP备 2026001888 号 · 本页信息仅供参考，具体服务以签约条款为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeJoin" aria-label="关闭预约弹窗">×</button>
+    <h3 id="joinModalTitle">预约参观久乐颐养社区</h3>
+    <p>请留下您的联系方式与意向城市，康养顾问会在 1 个工作日内与您确认到访时间。您也可以直接致电 400-880-9919。</p>
+    <form id="joinForm" style="margin-top:16px;display:grid;gap:12px;">
+      <label style="font-size:.88rem;color:var(--ink-soft);">称呼
+        <input type="text" required placeholder="如：王女士" style="display:block;width:100%;margin-top:6px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.95rem;">
+      </label>
+      <label style="font-size:.88rem;color:var(--ink-soft);">联系电话
+        <input type="tel" required placeholder="请输入手机号" style="display:block;width:100%;margin-top:6px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.95rem;">
+      </label>
+      <label style="font-size:.88rem;color:var(--ink-soft);">意向城市
+        <select style="display:block;width:100%;margin-top:6px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.95rem;background:#fff;">
+          <option>杭州</option><option>苏州</option><option>成都</option><option>青岛</option><option>其他城市</option>
+        </select>
+      </label>
+      <button type="submit" class="btn btn-primary">提交预约</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 课程筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseGrid .course-card'));
+  var searchInput = document.getElementById('courseSearch');
+  var emptyTip = document.getElementById('courseEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = card.getAttribute('data-key').toLowerCase();
+      var title = card.querySelector('h3').textContent.toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okText = !q || key.indexOf(q) > -1 || title.indexOf(q) > -1;
+      if(okCat && okText){
+        card.style.display = '';
+        shown++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 3. 点赞 + 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var next = liked ? base : base + 1;
+      var numEl = btn.querySelector('.num');
+      numEl.textContent = next;
+      btn.setAttribute('aria-pressed', liked ? 'false' : 'true');
+      btn.classList.toggle('liked', !liked);
+      btn.querySelector('span[aria-hidden]').textContent = liked ? '♡' : '♥';
+      toast(liked ? '已取消喜欢' : '已记录您的喜欢，谢谢支持');
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.querySelector('.txt').textContent = saved ? '收藏' : '已收藏';
+      btn.querySelector('span[aria-hidden]').textContent = saved ? '☆' : '★';
+      toast(saved ? '已取消收藏' : '已收藏该课程，可在个人中心查看');
+    });
+  });
+
+  /* 4. 评论展开 */
+  var toggleBtn = document.getElementById('toggleComments');
+  var moreBox = document.getElementById('moreComments');
+  toggleBtn.addEventListener('click', function(){
+    var open = moreBox.classList.toggle('show');
+    toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggleBtn.textContent = open ? '收起更多留言' : '展开更多留言';
+  });
+
+  /* 5. 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      toast('页面链接已复制，欢迎分享给家人');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    }else{
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 6. 预约弹窗 */
+  var joinModal = document.getElementById('joinModal');
+  var openJoin = document.getElementById('openJoin');
+  var closeJoin = document.getElementById('closeJoin');
+  var joinForm = document.getElementById('joinForm');
+  var lastFocus = null;
+
+  function showModal(){
+    lastFocus = document.activeElement;
+    joinModal.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    closeJoin.focus();
+  }
+  function hideModal(){
+    joinModal.classList.remove('show');
+    document.body.style.overflow = '';
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  openJoin.addEventListener('click', showModal);
+  closeJoin.addEventListener('click', hideModal);
+  joinModal.addEventListener('click', function(e){
+    if(e.target === joinModal) hideModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && joinModal.classList.contains('show')) hideModal();
+  });
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    hideModal();
+    joinForm.reset();
+    toast('预约已提交，康养顾问将在 1 个工作日内联系您');
+  });
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前项高亮 */
+  var sections = ['vision','service','course','story','faq'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(menu.querySelectorAll('a[href^="#"]'));
+
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            var on = a.getAttribute('href') === '#' + entry.target.id;
+            if(on){ a.setAttribute('aria-current','true'); }
+            else if(a.getAttribute('aria-current') === 'true'){ a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ observer.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
